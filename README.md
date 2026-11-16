@@ -10,6 +10,8 @@ danny
 
 `7teen` ,, `he,,him`
 - - -
+![Hits](https://hits.sh/github.com/VRYUNPLEASANT.svg?label=monkeys&color=f66921)
+
 im often offtab on pt, so *PLEASE* **W2I** !!
 <br>
 **C*H** is fine wit me
@@ -19,3 +21,4 @@ im awkwrd and usually dont talk for long but i do really like talking to people
 esp people who have the same interests as me....
 <br>
 i swear im not rude... :cry: 
+
