@@ -22,3 +22,7 @@ esp people who have the same interests as me....
 <br>
 i swear im not rude... :cry: 
 
+<br>
+check out my strwpage its so cool trust!
+<br> https://monkeeboy.straw.page/ 
+
